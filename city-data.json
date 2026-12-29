@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-29",
+  "note": "Only entries backed by an official or reputable news source are included. Businesses are named only when the source named them, with 'as reported by <source> on <date>'. Entries older than 12 months are hidden by the app.",
+  "cities": [
+    {
+      "id": "ludhiana",
+      "name": {
+        "en": "Ludhiana",
+        "hi": "लुधियाना",
+        "pa": "ਲੁਧਿਆਣਾ"
+      },
+      "state": "Punjab",
+      "enforcement": [
+        {
+          "id": "ldh_coldstore_2026",
+          "date": "2026-10-31",
+          "source": "Dainik Bhaskar",
+          "url": "https://www.bhaskar.com/local/punjab/ludhiana/news/ludhiana-food-safety-raid-stale-sweets-destroyed-diwali-supply-139551743.html",
+          "text": {
+            "en": "Before Diwali, the Ludhiana food safety department raided cold stores and destroyed more than 1 tonne of sweets that were about 2–3 months old. Samples of petha, gulab jamun and rasgulla were sent to the lab. No business was named in the report.",
+            "hi": "दिवाली से पहले लुधियाना खाद्य सुरक्षा विभाग ने कोल्ड स्टोरों पर छापे मारे और लगभग 2–3 महीने पुरानी एक टन से अधिक मिठाइयाँ नष्ट कराईं। पेठा, गुलाब जामुन और रसगुल्ले के सैंपल लैब भेजे गए। रिपोर्ट में किसी कारोबार का नाम नहीं था।",
+            "pa": "ਦੀਵਾਲੀ ਤੋਂ ਪਹਿਲਾਂ ਲੁਧਿਆਣਾ ਖੁਰਾਕ ਸੁਰੱਖਿਆ ਵਿਭਾਗ ਨੇ ਕੋਲਡ ਸਟੋਰਾਂ ਤੇ ਛਾਪੇ ਮਾਰੇ ਤੇ ਲਗਭਗ 2–3 ਮਹੀਨੇ ਪੁਰਾਣੀਆਂ ਇੱਕ ਟਨ ਤੋਂ ਵੱਧ ਮਠਿਆਈਆਂ ਨਸ਼ਟ ਕਰਵਾਈਆਂ। ਪੇਠਾ, ਗੁਲਾਬ ਜਾਮੁਨ ਤੇ ਰਸਗੁੱਲੇ ਦੇ ਸੈਂਪਲ ਲੈਬ ਭੇਜੇ ਗਏ। ਰਿਪੋਰਟ ਵਿੱਚ ਕਿਸੇ ਕਾਰੋਬਾਰ ਦਾ ਨਾਂ ਨਹੀਂ ਸੀ।"
+          },
+          "quote": "करीब 2 से 3 महीने पुरानी एक टन से अधिक मिठाइयां नष्ट करवाई गईं।"
+        }
+      ],
+      "trusted": [
+        {
+          "id": "ldh_csfh",
+          "kind": "potential_street_food_hub",
+          "text": {
+            "en": "Eat Right India lists Gill Road Cycle Market, Kitchlu Nagar and Rishi Nagar in Ludhiana as potential Clean Street Food Hubs (a suggestive list, not a certification).",
+            "hi": "ईट राइट इंडिया लुधियाना में गिल रोड साइकिल मार्केट, किचलू नगर और ऋषि नगर को संभावित क्लीन स्ट्रीट फूड हब बताता है (सुझाई गई सूची, प्रमाणन नहीं)।",
+            "pa": "ਈਟ ਰਾਈਟ ਇੰਡੀਆ ਲੁਧਿਆਣਾ ਵਿੱਚ ਗਿੱਲ ਰੋਡ ਸਾਈਕਲ ਮਾਰਕੀਟ, ਕਿਚਲੂ ਨਗਰ ਤੇ ਰਿਸ਼ੀ ਨਗਰ ਨੂੰ ਸੰਭਾਵੀ ਕਲੀਨ ਸਟ੍ਰੀਟ ਫੂਡ ਹੱਬ ਦੱਸਦਾ ਹੈ (ਸੁਝਾਈ ਸੂਚੀ, ਪ੍ਰਮਾਣਨ ਨਹੀਂ)।"
+          },
+          "source": "Eat Right India (FSSAI)",
+          "url": "https://eatrightindia.gov.in/streetfoodhub/media/List%20of%20Potential%20hubs%20for%20Clean%20Street%20Food%20Hub.pdf"
+        }
+      ]
+    },
+    {
+      "id": "amritsar",
+      "name": {
+        "en": "Amritsar",
+        "hi": "अमृतसर",
+        "pa": "ਅੰਮ੍ਰਿਤਸਰ"
+      },
+      "state": "Punjab",
+      "enforcement": [
+        {
+          "id": "asr_sweets_2026",
+          "date": "2026-10-07",
+          "source": "Dainik Bhaskar",
+          "url": "https://www.bhaskar.com/local/punjab/amritsar/news/the-food-safety-department-destroyed-7-kg-of-sweets-issued-notices-to-two-shops-and-issued-a-challan-to-one-dbp-139273638.html",
+          "text": {
+            "en": "During checking in Rani Ka Bagh and Chheharta, the food safety department destroyed 7 kg of stale or coloured sweets, 30 litres of expired cold drinks and 5 kg of rotten fruit. Two shops got notices for not showing a licence. No shop was named.",
+            "hi": "रानी का बाग और छेहर्टा में चेकिंग के दौरान खाद्य सुरक्षा विभाग ने 7 किलो बासी या रंग वाली मिठाई, 30 लीटर एक्सपायर्ड कोल्ड ड्रिंक और 5 किलो सड़े फल नष्ट कराए। लाइसेंस न दिखाने पर 2 दुकानों को नोटिस दिए गए। किसी दुकान का नाम नहीं था।",
+            "pa": "ਰਾਣੀ ਕਾ ਬਾਗ਼ ਤੇ ਛੇਹਰਟਾ ਵਿੱਚ ਚੈਕਿੰਗ ਦੌਰਾਨ ਖੁਰਾਕ ਸੁਰੱਖਿਆ ਵਿਭਾਗ ਨੇ 7 ਕਿਲੋ ਬਾਸੀ ਜਾਂ ਰੰਗ ਵਾਲੀ ਮਠਿਆਈ, 30 ਲੀਟਰ ਐਕਸਪਾਇਰਡ ਕੋਲਡ ਡ੍ਰਿੰਕ ਤੇ 5 ਕਿਲੋ ਸੜੇ ਫਲ ਨਸ਼ਟ ਕਰਵਾਏ। ਲਾਇਸੈਂਸ ਨਾ ਦਿਖਾਉਣ ਤੇ 2 ਦੁਕਾਨਾਂ ਨੂੰ ਨੋਟਿਸ ਦਿੱਤੇ ਗਏ। ਕਿਸੇ ਦੁਕਾਨ ਦਾ ਨਾਂ ਨਹੀਂ ਸੀ।"
+          },
+          "quote": "मौके पर 7 किलो बासी-रंग युक्त मिठाइयां, 30 लीटर एक्सपायर्ड कोल्ड ड्रिंक और 5 किलो सड़े फल नष्ट कराए गए।"
+        }
+      ],
+      "trusted": [
+        {
+          "id": "asr_csfh",
+          "kind": "potential_street_food_hub",
+          "text": {
+            "en": "Eat Right India lists the area near the Golden Temple in Amritsar as a potential Clean Street Food Hub (a suggestive list, not a certification).",
+            "hi": "ईट राइट इंडिया अमृतसर में स्वर्ण मंदिर के पास के क्षेत्र को संभावित क्लीन स्ट्रीट फूड हब बताता है (सुझाई गई सूची, प्रमाणन नहीं)।",
+            "pa": "ਈਟ ਰਾਈਟ ਇੰਡੀਆ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਸ੍ਰੀ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਨੇੜੇ ਦੇ ਇਲਾਕੇ ਨੂੰ ਸੰਭਾਵੀ ਕਲੀਨ ਸਟ੍ਰੀਟ ਫੂਡ ਹੱਬ ਦੱਸਦਾ ਹੈ (ਸੁਝਾਈ ਸੂਚੀ, ਪ੍ਰਮਾਣਨ ਨਹੀਂ)।"
+          },
+          "source": "Eat Right India (FSSAI)",
+          "url": "https://eatrightindia.gov.in/streetfoodhub/media/List%20of%20Potential%20hubs%20for%20Clean%20Street%20Food%20Hub.pdf"
+        }
+      ]
+    },
+    {
+      "id": "jalandhar",
+      "name": {
+        "en": "Jalandhar",
+        "hi": "जालंधर",
+        "pa": "ਜਲੰਧਰ"
+      },
+      "state": "Punjab",
+      "enforcement": [
+        {
+          "id": "jal_petha_2026",
+          "date": "2026-10-20",
+          "source": "Dainik Bhaskar",
+          "url": "https://www.bhaskar.com/local/punjab/jalandhar/news/jalandhar-food-safety-raid-sweet-shops-samples-seized-139427662.html",
+          "text": {
+            "en": "Before Dussehra, the Jalandhar food safety wing found 50 kg of stale petha and had it destroyed. It took 5 samples (petha, chana barfi, namkeen, feniyan) and gave improvement notices to 2 shopkeepers for poor cleanliness. Shops in Maqsudan, Mitthu Basti, Nagra village and Mahavir Marg were checked. No shop was named.",
+            "hi": "दशहरे से पहले जालंधर फूड सेफ्टी विंग ने 50 किलो बासी पेठा पकड़ा और नष्ट कराया। 5 सैंपल (पेठा, चना बर्फी, नमकीन, फेनियाँ) लिए और साफ-सफाई में कमी पर 2 दुकानदारों को सुधार नोटिस दिए। मकसूदां, मिट्ठू बस्ती, नगरा गांव और महावीर मार्ग की दुकानें जाँची गईं। किसी दुकान का नाम नहीं था।",
+            "pa": "ਦੁਸਹਿਰੇ ਤੋਂ ਪਹਿਲਾਂ ਜਲੰਧਰ ਫੂਡ ਸੇਫਟੀ ਵਿੰਗ ਨੇ 50 ਕਿਲੋ ਬਾਸੀ ਪੇਠਾ ਫੜਿਆ ਤੇ ਨਸ਼ਟ ਕਰਵਾਇਆ। 5 ਸੈਂਪਲ (ਪੇਠਾ, ਚਨਾ ਬਰਫ਼ੀ, ਨਮਕੀਨ, ਫੇਣੀਆਂ) ਲਏ ਤੇ ਸਫ਼ਾਈ ਵਿੱਚ ਕਮੀ ਤੇ 2 ਦੁਕਾਨਦਾਰਾਂ ਨੂੰ ਸੁਧਾਰ ਨੋਟਿਸ ਦਿੱਤੇ। ਮਕਸੂਦਾਂ, ਮਿੱਠੂ ਬਸਤੀ, ਨਗਰਾ ਪਿੰਡ ਤੇ ਮਹਾਵੀਰ ਮਾਰਗ ਦੀਆਂ ਦੁਕਾਨਾਂ ਜਾਂਚੀਆਂ ਗਈਆਂ। ਕਿਸੇ ਦੁਕਾਨ ਦਾ ਨਾਂ ਨਹੀਂ ਸੀ।"
+          },
+          "quote": "जालंधर में दशहरा पर बिकने से पहले 50 किलो पेठा नष्ट करवाया गया।"
+        }
+      ],
+      "trusted": [
+        {
+          "id": "jal_csfh",
+          "kind": "potential_street_food_hub",
+          "text": {
+            "en": "Eat Right India lists Adarsh Nagar Market in Jalandhar as a potential Clean Street Food Hub (a suggestive list, not a certification).",
+            "hi": "ईट राइट इंडिया जालंधर में आदर्श नगर मार्केट को संभावित क्लीन स्ट्रीट फूड हब बताता है (सुझाई गई सूची, प्रमाणन नहीं)।",
+            "pa": "ਈਟ ਰਾਈਟ ਇੰਡੀਆ ਜਲੰਧਰ ਵਿੱਚ ਆਦਰਸ਼ ਨਗਰ ਮਾਰਕੀਟ ਨੂੰ ਸੰਭਾਵੀ ਕਲੀਨ ਸਟ੍ਰੀਟ ਫੂਡ ਹੱਬ ਦੱਸਦਾ ਹੈ (ਸੁਝਾਈ ਸੂਚੀ, ਪ੍ਰਮਾਣਨ ਨਹੀਂ)।"
+          },
+          "source": "Eat Right India (FSSAI)",
+          "url": "https://eatrightindia.gov.in/streetfoodhub/media/List%20of%20Potential%20hubs%20for%20Clean%20Street%20Food%20Hub.pdf"
+        }
+      ]
+    },
+    {
+      "id": "patiala",
+      "name": {
+        "en": "Patiala",
+        "hi": "पटियाला",
+        "pa": "ਪਟਿਆਲਾ"
+      },
+      "state": "Punjab",
+      "enforcement": [
+        {
+          "id": "ptl_paneer_2026",
+          "date": "2026-10-11",
+          "source": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/cities/chandigarh-news/food-safety-team-seizes-125-kg-paneer-in-patiala-101791658675439.html",
+          "text": {
+            "en": "The Patiala food safety team seized about 125 kg of paneer from a dairy in Chhatera village on suspicion, pending lab results, and took paneer and ghee samples in Samana. As reported by Hindustan Times on 11 Oct 2026, the dairy was named \"Punjab Milk Dairy\". This is a suspicion, not a final finding.",
+            "hi": "पटियाला खाद्य सुरक्षा टीम ने छतेरा गाँव की एक डेयरी से संदेह के आधार पर लगभग 125 किलो पनीर जब्त किया, लैब रिपोर्ट आनी बाकी है, और समाना में पनीर व घी के सैंपल लिए। हिंदुस्तान टाइम्स, 11 अक्टूबर 2026 की रिपोर्ट के अनुसार डेयरी का नाम \"Punjab Milk Dairy\" था। यह संदेह है, अंतिम निष्कर्ष नहीं।",
+            "pa": "ਪਟਿਆਲਾ ਖੁਰਾਕ ਸੁਰੱਖਿਆ ਟੀਮ ਨੇ ਛਤੇੜਾ ਪਿੰਡ ਦੀ ਇੱਕ ਡੇਅਰੀ ਤੋਂ ਸ਼ੱਕ ਦੇ ਆਧਾਰ ਤੇ ਲਗਭਗ 125 ਕਿਲੋ ਪਨੀਰ ਜ਼ਬਤ ਕੀਤਾ, ਲੈਬ ਰਿਪੋਰਟ ਆਉਣੀ ਬਾਕੀ ਹੈ, ਤੇ ਸਮਾਣਾ ਵਿੱਚ ਪਨੀਰ ਤੇ ਘਿਓ ਦੇ ਸੈਂਪਲ ਲਏ। ਹਿੰਦੁਸਤਾਨ ਟਾਈਮਜ਼, 11 ਅਕਤੂਬਰ 2026 ਦੀ ਰਿਪੋਰਟ ਅਨੁਸਾਰ ਡੇਅਰੀ ਦਾ ਨਾਂ \"Punjab Milk Dairy\" ਸੀ। ਇਹ ਸ਼ੱਕ ਹੈ, ਆਖ਼ਰੀ ਨਤੀਜਾ ਨਹੀਂ।"
+          },
+          "quote": "officials confiscated around 125 kg of paneer from a dairy located in Chhatera village.",
+          "business_named_by_source": "Punjab Milk Dairy"
+        }
+      ],
+      "trusted": []
+    },
+    {
+      "id": "punjab_statewide",
+      "name": {
+        "en": "Punjab (whole state)",
+        "hi": "पंजाब (पूरा राज्य)",
+        "pa": "ਪੰਜਾਬ (ਪੂਰਾ ਰਾਜ)"
+      },
+      "state": "Punjab",
+      "enforcement": [
+        {
+          "id": "pb_drive_2026",
+          "date": "2026-11-04",
+          "source": "The Statesman",
+          "url": "https://www.thestatesman.com/india/in-state-wide-food-safety-drive-ahead-of-festive-season-punjab-seizes-over-11-tonnes-of-suspected-unsafe-products-1503658898.html",
+          "text": {
+            "en": "In a state-wide festive drive across all 23 districts, Punjab seized over 11 tonnes of suspected unsafe food, including desi ghee, paneer, khoa and sweets, and destroyed about 5 tonnes of adulterated milk products and sweets. Of 437 milk and dairy samples checked for paneer and khoa purity, 218 failed standards, including 51 declared unsafe.",
+            "hi": "सभी 23 जिलों में त्योहारी अभियान में पंजाब ने देसी घी, पनीर, खोया और मिठाई समेत 11 टन से अधिक संदिग्ध असुरक्षित खाना जब्त किया और लगभग 5 टन मिलावटी दूध उत्पाद और मिठाई नष्ट की। पनीर और खोया की शुद्धता के लिए जाँचे 437 दूध व डेयरी सैंपलों में से 218 मानक पर खरे नहीं उतरे, जिनमें 51 असुरक्षित घोषित हुए।",
+            "pa": "ਸਾਰੇ 23 ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚ ਤਿਉਹਾਰੀ ਮੁਹਿੰਮ ਵਿੱਚ ਪੰਜਾਬ ਨੇ ਦੇਸੀ ਘਿਓ, ਪਨੀਰ, ਖੋਆ ਤੇ ਮਠਿਆਈ ਸਮੇਤ 11 ਟਨ ਤੋਂ ਵੱਧ ਸ਼ੱਕੀ ਅਸੁਰੱਖਿਅਤ ਖਾਣਾ ਜ਼ਬਤ ਕੀਤਾ ਤੇ ਲਗਭਗ 5 ਟਨ ਮਿਲਾਵਟੀ ਦੁੱਧ ਉਤਪਾਦ ਤੇ ਮਠਿਆਈ ਨਸ਼ਟ ਕੀਤੀ। ਪਨੀਰ ਤੇ ਖੋਆ ਦੀ ਸ਼ੁੱਧਤਾ ਲਈ ਜਾਂਚੇ 437 ਦੁੱਧ ਤੇ ਡੇਅਰੀ ਸੈਂਪਲਾਂ ਵਿੱਚੋਂ 218 ਮਿਆਰ ਤੇ ਖਰੇ ਨਾ ਉਤਰੇ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ 51 ਅਸੁਰੱਖਿਅਤ ਐਲਾਨੇ ਗਏ।"
+          },
+          "quote": "the department seized more than 11 tonnes of suspected unsafe food products, including desi ghee, paneer, khoa, sweets, edible oil and vanaspati."
+        },
+        {
+          "id": "pb_analogue_ban_2026",
+          "date": "2026-08-20",
+          "source": "The Economic Times",
+          "url": "https://m.economictimes.com/industry/cons-products/food/punjab-government-imposes-one-year-ban-on-manufacture-sale-and-storage-of-analogue-paneer/articleshow/133587203.cms",
+          "text": {
+            "en": "Punjab banned the manufacture, storage, transport, distribution and sale of analogue (non-dairy) paneer sold as \"paneer\" for one year (Prohibition Order No. Food(Pb)/2026/1406, 20 Aug 2026).",
+            "hi": "पंजाब ने \"पनीर\" के नाम पर बिकने वाले एनालॉग (बिना दूध) पनीर के निर्माण, भंडारण, परिवहन, वितरण और बिक्री पर एक साल की पाबंदी लगाई (प्रतिबंध आदेश सं. Food(Pb)/2026/1406, 20 अगस्त 2026)।",
+            "pa": "ਪੰਜਾਬ ਨੇ \"ਪਨੀਰ\" ਦੇ ਨਾਂ ਤੇ ਵਿਕਣ ਵਾਲੇ ਐਨਾਲਾਗ (ਬਿਨਾਂ ਦੁੱਧ) ਪਨੀਰ ਦੇ ਨਿਰਮਾਣ, ਭੰਡਾਰਨ, ਢੋਆ-ਢੁਆਈ, ਵੰਡ ਤੇ ਵਿਕਰੀ ਤੇ ਇੱਕ ਸਾਲ ਦੀ ਪਾਬੰਦੀ ਲਾਈ (ਪਾਬੰਦੀ ਹੁਕਮ ਨੰ. Food(Pb)/2026/1406, 20 ਅਗਸਤ 2026)।"
+          },
+          "quote": "imposed a one-year prohibition on the manufacture, storage, transport, distribution and sale of analogue or non-dairy paneer being marketed under the name \"paneer\""
+        }
+      ],
+      "trusted": []
+    },
+    {
+      "id": "chandigarh",
+      "name": {
+        "en": "Chandigarh",
+        "hi": "चंडीगढ़",
+        "pa": "ਚੰਡੀਗੜ੍ਹ"
+      },
+      "state": "Chandigarh",
+      "enforcement": [],
+      "trusted": [
+        {
+          "id": "chd_csfh",
+          "kind": "potential_street_food_hub",
+          "text": {
+            "en": "Eat Right India lists Sector 11 and Sukhna Lake in Chandigarh as potential Clean Street Food Hubs (a suggestive list, not a certification).",
+            "hi": "ईट राइट इंडिया चंडीगढ़ में सेक्टर 11 और सुखना लेक को संभावित क्लीन स्ट्रीट फूड हब बताता है (सुझाई गई सूची, प्रमाणन नहीं)।",
+            "pa": "ਈਟ ਰਾਈਟ ਇੰਡੀਆ ਚੰਡੀਗੜ੍ਹ ਵਿੱਚ ਸੈਕਟਰ 11 ਤੇ ਸੁਖਨਾ ਲੇਕ ਨੂੰ ਸੰਭਾਵੀ ਕਲੀਨ ਸਟ੍ਰੀਟ ਫੂਡ ਹੱਬ ਦੱਸਦਾ ਹੈ (ਸੁਝਾਈ ਸੂਚੀ, ਪ੍ਰਮਾਣਨ ਨਹੀਂ)।"
+          },
+          "source": "Eat Right India (FSSAI)",
+          "url": "https://eatrightindia.gov.in/streetfoodhub/media/List%20of%20Potential%20hubs%20for%20Clean%20Street%20Food%20Hub.pdf"
+        }
+      ]
+    }
+  ],
+  "official_links": [
+    {
+      "id": "foscos",
+      "text": {
+        "en": "Check an FSSAI licence on FoSCoS",
+        "hi": "FoSCoS पर FSSAI लाइसेंस जाँचें",
+        "pa": "FoSCoS ਤੇ FSSAI ਲਾਇਸੈਂਸ ਜਾਂਚੋ"
+      },
+      "url": "https://foscos.fssai.gov.in/"
+    },
+    {
+      "id": "hygiene",
+      "text": {
+        "en": "FSSAI Hygiene Rating of restaurants and sweet shops",
+        "hi": "रेस्टोरेंट और मिठाई दुकानों की FSSAI हाइजीन रेटिंग",
+        "pa": "ਰੈਸਟੋਰੈਂਟ ਤੇ ਮਠਿਆਈ ਦੁਕਾਨਾਂ ਦੀ FSSAI ਹਾਈਜੀਨ ਰੇਟਿੰਗ"
+      },
+      "url": "https://hygiene.fssai.gov.in/"
+    },
+    {
+      "id": "biscare",
+      "text": {
+        "en": "BIS Care app: check hallmark and ISI licence",
+        "hi": "BIS Care ऐप: हॉलमार्क और ISI लाइसेंस जाँचें",
+        "pa": "BIS Care ਐਪ: ਹਾਲਮਾਰਕ ਤੇ ISI ਲਾਇਸੈਂਸ ਜਾਂਚੋ"
+      },
+      "url": "https://www.bis.gov.in/bis-apps/?lang=en"
+    },
+    {
+      "id": "janaushadhi",
+      "text": {
+        "en": "Jan Aushadhi Kendras (affordable generic medicines)",
+        "hi": "जन औषधि केंद्र (किफायती जेनेरिक दवाइयाँ)",
+        "pa": "ਜਨ ਔਸ਼ਧੀ ਕੇਂਦਰ (ਕਿਫ਼ਾਇਤੀ ਜੈਨੇਰਿਕ ਦਵਾਈਆਂ)"
+      },
+      "url": "https://janaushadhi.gov.in/"
+    }
+  ]
+}
